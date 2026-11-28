@@ -1,0 +1,8 @@
+services:
+  api-terminal:
+    build: .
+    container_name: api-terminal
+    ports:
+      - "8081:8000"
+    environment:
+      - NAMA=${NAMA}
